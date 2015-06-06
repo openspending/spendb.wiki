@@ -3,8 +3,19 @@
 SpenDB requires the following packages to be installed either locally or on appropriate database/queue servers:
 
 * [Python](http://www.python.org/) >= 2.7, with [pip](http://pypi.python.org/pypi/pip) and [virtualenv](http://pypi.python.org/pypi/virtualenv)
-* [PostgreSQL](http://www.postgres.org/) >= 8.4. A database needs to be set up as UTF-8, and a user account must be able to alter the database schema at run-time.
+* [PostgreSQL](http://www.postgres.org/) >= 9.3. A database needs to be set up as UTF-8, and a user account must be able to alter the database schema at run-time.
 * [RabbitMQ](http://www.rabbitmq.com/) >= 2.6.1 or another processing queue supported by [celery](http://www.celeryproject.org/). For testing, non-queue processing is supported but not recommended.
+* [Node.js](http://nodejs.org), NPM and global installations of ``less``, ``uglifyjs`` and ``bower``. 
+
+On a Debian/Ubuntu system, you can install all required dependencies with a command along the lines of:
+
+```bash
+$ add-apt-repository -y ppa:chris-lea/node.js && apt-get update
+$ apt-get install -y nodejs libpq-dev rabbitmq-server postgresql-9.4 \
+    git python2.7 python-pip build-essential python-dev \
+    libxml2-dev libxslt1-dev libpq-dev apt-utils ca-certificates \
+$ npm install -g bower less uglify-js
+```
 
 ## Installation through docker
 
@@ -54,15 +65,19 @@ For Windows users, also run:
 $ pip install -r windows_reqs.txt
 ```
 
-You will also need to install python bindings for your database. For example,
-for Postgresql you will want to install the psycopg2 library:
+You will also need to install python bindings for your database. For example, for Postgresql you will want to install the psycopg2 library:
 
 ```bash
 $ pip install psycopg2
 ```
 
-Create a database if you do not have one already. We recommend using Postgres
-but you can use anything compatible with SQLAlchemy. For postgres you would do::
+Next, download the relevant JavaScript and CSS dependencies are installed via ``bower``:
+
+```bash
+$ bower install
+```
+
+Create a database if you do not have one already. We recommend using Postgres but you can use anything compatible with SQLAlchemy. For postgres you would do:
 
 ```bash
 $ createdb -E utf-8 --owner {your-database-user} spendb
@@ -84,7 +99,7 @@ Edit the configuration files to make sure you're pointing to a valid database UR
 SQLALCHEMY_DATABASE_URI = 'postgresql://{user}:{pass}@localhost/spendb'
 ```
 
-Initialize the database:
+Initialise the database:
 
 ```bash
 $ spendb db migrate
