@@ -4,9 +4,17 @@ SpenDB requires the following packages to be installed either locally or on appr
 
 * [Python](http://www.python.org/) >= 2.7, with [pip](http://pypi.python.org/pypi/pip) and [virtualenv](http://pypi.python.org/pypi/virtualenv)
 * [PostgreSQL](http://www.postgres.org/) >= 8.4. A database needs to be set up as UTF-8, and a user account must be able to alter the database schema at run-time.
-* [RabbitMQ](http://www.rabbitmq.com/) >= 2.6.1 or another processing queue supported by [celery](http://www.celeryproject.org/). For testing, non-queue processing is supported but no recommended.
+* [RabbitMQ](http://www.rabbitmq.com/) >= 2.6.1 or another processing queue supported by [celery](http://www.celeryproject.org/). For testing, non-queue processing is supported but not recommended.
 
-## Installation
+## Installation through docker
+
+We're experimenting with a ``docker``-based setup mechanism for SpenDB. Since a database server and a queue are required, ``docker-compose`` will be used to orchestrate these different services. At the moment, that setup is not well-tested. You can use the existing ``Dockerfile`` to generate an image for the core software, though:
+
+```bash
+$ docker build .
+```
+
+## Installation from source
 
 First, check out the source code from the repository, e.g. via git on 
 the command line:
