@@ -6,6 +6,7 @@ This Wiki will become the primary source of documentation for the project, inclu
 
 * [[Conceptual overview]]
 * [[Web API]]
+  * Example: [[How Where Does My Money Go uses the slicer API]]
 * [[Developer installation]]
 * [[Deployment instructions]]
 * [[Internationalisation]]
