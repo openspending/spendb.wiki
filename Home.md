@@ -5,6 +5,7 @@ The SpenDB platform is open-source software for exploring and understanding fina
 This Wiki will become the primary source of documentation for the project, including high-level documents, conceptual sketches, developer and deployment instructions.
 
 * [[Conceptual overview]]
+  * [[Domain model]]
 * [[Web API]]
   * Example: [[How Where Does My Money Go uses the slicer API]]
 * [[Developer installation]]
