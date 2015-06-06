@@ -132,5 +132,5 @@ server {
 In a completely unexpected turn of events, ``nginx`` can be started  as a daemon:
 
 ```bash
-# /etc/init.d/nginx start
+$ sudo /etc/init.d/nginx start
 ```
