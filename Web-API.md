@@ -15,5 +15,7 @@
 * ``GET /api/3/datasets/:name/sources`` - list existing sources
 * ``POST /api/3/datasets/:name/sources/submit`` - submit a new source from a ``url`` and begin loading
 * ``POST /api/3/datasets/:name/sources/upload`` - upload a ``file`` to create a new source and begin loading
+* ``GET /api/3/datasets/:name/sources/:source`` - get source metadata by the normalised file name
+* ``GET /api/3/datasets/:name/serve/:source`` - download the source data as-is
 * ``GET /api/3/datasets/:name/runs`` - list runs for a dataset
 * ``GET /api/3/datasets/:name/runs/:id`` - get details for a run, including the log
