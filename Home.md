@@ -9,5 +9,7 @@ This Wiki will become the primary source of documentation for the project, inclu
 * [[Web API]]
   * Example: [[How Where Does My Money Go uses the slicer API]]
 * [[Developer installation]]
+  * [[Database migrations]]
+  * [[Writing tests]]
 * [[Deployment instructions]]
 * [[Internationalisation]]
