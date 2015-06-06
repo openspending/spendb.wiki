@@ -28,6 +28,12 @@ This can be used in remote web pages to include data as a simple ``script`` tag:
     </script>
     <script src="http://mapthemoney.org/cra.json?callback=foo"></script>
 
+## Slicer API
+
+Most analytical functions are exposed as part of the [Cubes](http://cubes.databrewery.org/) package's [Slicer OLAP API](https://cubes.readthedocs.org/en/latest/server.html). They will access the database and allow for many operations such as data filtering and aggregation.
+
+The slicer API is exposed at ``/api/slicer`` (no version indicated). For usage examples see: [[How Where Does My Money Go uses the slicer API]].
+
 ## API Endpoints
 
 **This needs to be fleshed out, but working with ``curl`` should allow you to see the format for most calls.**
