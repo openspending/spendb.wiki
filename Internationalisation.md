@@ -1,6 +1,6 @@
 Translation workflow:
 
-Update .pot file from source:
+### Update .pot file from source:
 
 ```bash
 $ pybabel extract -F babel.cfg -k lazy_gettext -o spendb/translations/messages.pot spendb
@@ -9,7 +9,7 @@ $ pybabel extract -F babel.cfg -k lazy_gettext -o spendb/translations/messages.p
 Examine the .pot (or at least its diff) for bogus messages, and fix up any
 errors in the source. Pay particular attention to templates.
 
-Commit the updated .pot
+### Commit the updated .pot
 
 Update .po files from .pot:
 
@@ -17,7 +17,7 @@ Update .po files from .pot:
 $ pybabel update -i messages.pot -d spendb/translations
 ```
 
-## Ship .po files off for translation
+### Ship .po files off for translation
 
 Edit bin/update_translations ; you must
 list each language code on a separate line.
