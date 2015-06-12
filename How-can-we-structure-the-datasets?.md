@@ -2,6 +2,8 @@ One of the issues with existing [OpenSpending](http://openspending.org) is that 
 
 These challenges could be addressed with better, more domain-specific metadata. As more metadata is available about the coverage of the data (both in terms of time and institutions), this should also help to be more systematic in mapping out regions or countries.
 
+The outcome of this discussion will be [pudo/fiscalmodel](https://github.com/pudo/fiscalmodel), a re-usable Python package with metadata.
+
 ## Dataset-level metadata
 
 * Country
