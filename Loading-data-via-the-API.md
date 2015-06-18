@@ -79,9 +79,7 @@ def load_dataset(metadata, source_file, model):
     runs_url = res.json().get('runs_url')
     while True:
         res = session.get(runs_url)
-        runs = res.json().get('results')
-        runs = sorted(runs, key=lambda r: r.get('time_start'))
-        current_run = runs[-1]
+        current_run = res.json().get('results')[0]
         assert current_run['status'] != 'failed'
 
         # There are multiple operations, we want to wait for
