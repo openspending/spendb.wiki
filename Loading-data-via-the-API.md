@@ -2,7 +2,7 @@ Data loading in SpenDB is entirely controlled via the systems REST API, so all a
 
 * Create or update a dataset on SpenDB via a POST request to ``/api/3/datasets``.
 * Upload a source data file or submit a source data URL (POST to ``/api/3/datasets/:name/source/upload`` or ``/api/3/datasets/:name/source/submit``, respectively).
-* Wait for data to be loaded into the database and then submit a data model to specify measures and dimensions on the data (POST to ``/api/3/datasets/:name/model``).
+* Wait for data to be loaded into the database and then submit a [data model](https://github.com/pudo/spendb/wiki/Domain-model) to specify measures and dimensions on the data (POST to ``/api/3/datasets/:name/model``).
 
 Below is an annotated example, taken from [this contrib script](https://github.com/pudo/spendb/blob/master/contrib/spendb_importer.py):
 
