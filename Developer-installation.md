@@ -14,7 +14,7 @@ $ add-apt-repository -y ppa:chris-lea/node.js && apt-get update
 $ apt-get install -y nodejs libpq-dev rabbitmq-server postgresql-9.4 \
     git python2.7 python-pip build-essential python-dev \
     libxml2-dev libxslt1-dev libpq-dev apt-utils ca-certificates \
-$ npm install -g bower less uglify-js
+$ npm install -g bower less uglify-js grunt-cli
 ```
 
 ## Installation through docker
@@ -31,7 +31,7 @@ First, check out the source code from the repository, e.g. via git on
 the command line:
 
 ```bash
-$ git clone http://github.com/pudo/spendb.git
+$ git clone http://github.com/spendb/spendb.git
 $ cd spendb
 ```
 
@@ -59,25 +59,26 @@ This should be pretty painless. Just run:
 $ pip install -r requirements.txt -e .
 ```
 
-For Windows users, also run:
+Next, download the JavaScript front-end application and install it via ``bower``:
 
 ```bash
-$ pip install -r windows_reqs.txt
-```
-
-You will also need to install python bindings for your database. For example, for Postgresql you will want to install the psycopg2 library:
-
-```bash
-$ pip install psycopg2
-```
-
-Next, download the relevant JavaScript and CSS dependencies are installed via ``bower``:
-
-```bash
+$ git clone http://github.com/spendb/spendb.ui.git
+$ cd spendb.ui
+$ npm install
 $ bower install
+$ grunt
+$ bower link
+$ cd ..
+$ grunt link spendb.ui
 ```
 
-Create a database if you do not have one already. We recommend using Postgres but you can use anything compatible with SQLAlchemy. For postgres you would do:
+While coding on the UI, make sure to also run a terminal window to compile assets after changes: 
+
+```bash
+$ grunt watch
+```
+
+To continue the installation, create a database if you do not have one already:
 
 ```bash
 $ createdb -E utf-8 --owner {your-database-user} spendb
@@ -86,7 +87,7 @@ $ createdb -E utf-8 --owner {your-database-user} spendb
 Having done that, you can copy configuration templates:
 
 ```bash
-$ cp settings.py_tmpl settings.py
+$ cp prod_settings.py settings.py
 $ export SPENDB_SETTINGS=`pwd`/settings.py
 ```
 
