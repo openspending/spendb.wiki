@@ -1,1 +1,1 @@
-If you are stuck with the installation or usage of SpenDB, please: search for existing bug reports or [file an issue](https://github.com/spendb/spendb/issues), pitch up on [Gitter chat](https://gitter.im/spendb/spendb), or message the [openspending-dev](https://lists.okfn.org/mailman/listinfo/openspending-dev) mailing list.
+If you are stuck with the installation or usage of SpenDB, please: search for existing bug reports or [file an issue](https://github.com/spendb/spendb/issues), or message the [spendb](https://groups.google.com/forum/#!forum/spendb) mailing list.
