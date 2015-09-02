@@ -31,7 +31,7 @@ First, check out the source code from the repository, e.g. via git on
 the command line:
 
 ```bash
-$ git clone http://github.com/spendb/spendb.git
+$ git clone https://github.com/spendb/spendb.git
 $ cd spendb
 ```
 
