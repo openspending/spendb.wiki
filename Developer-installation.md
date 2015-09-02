@@ -100,6 +100,12 @@ Edit the configuration files to make sure you're pointing to a valid database UR
 SQLALCHEMY_DATABASE_URI = 'postgresql://{user}:{pass}@localhost/spendb'
 ```
 
+Set the secret key to something uniquely unique:
+
+```ini
+SECRET_KEY = 'SOME-VERY-LONG-STRING-WITH-ALL-SORTS-OF-DIFFERENT-CHARACTERS'
+```
+
 Initialise the database:
 
 ```bash
