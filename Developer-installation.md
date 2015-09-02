@@ -126,7 +126,13 @@ Run the application:
 $ spendb runserver
 ```
 
-In order to use web-based importing and loading, you will also need to set up the celery-based background daemon. When running this, make sure to have an instance of RabbitMQ installed and running and then execute:
+In order to use web-based importing and loading, you will also need to set up the celery-based background daemon. When running this, make sure to have an instance of [RabbitMQ](http://celery.readthedocs.org/en/latest/getting-started/brokers/rabbitmq.html) installed. Run the RabbitMQ server with:
+
+```bash
+$ sudo rabbitmq-server
+```
+
+And then lift up the Celery task queue with:
 
 ```bash
 $ celery -A spendb.tasks worker -l info
