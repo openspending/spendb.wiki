@@ -91,7 +91,7 @@ $ cp prod_settings.py settings.py
 $ export SPENDB_SETTINGS=`pwd`/settings.py
 ```
 
-Ensure that the ``SPENDB_SETTINGS`` environment variable is set whenever you work with the application.
+Ensure that the ``SPENDB_SETTINGS`` environment variable is set whenever you work with the application (if you externalize the command via ``.bashrc`` or ``.bash_profile`` you have to replace `pwd` with the absolute path version).
 
 Edit the configuration files to make sure you're pointing to a valid database URL is set:
 
