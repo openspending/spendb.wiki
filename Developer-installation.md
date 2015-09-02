@@ -71,7 +71,7 @@ $ bower install
 $ grunt
 $ bower link
 $ cd ..
-$ grunt link spendb.ui
+$ bower link spendb.ui
 ```
 
 While coding on the UI, make sure to also run a terminal window to compile assets after changes: 
