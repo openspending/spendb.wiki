@@ -78,7 +78,7 @@ While coding on the UI, make sure to also run a terminal window to compile asset
 $ grunt watch
 ```
 
-To continue the installation, create a database if you do not have one already:
+To continue the installation, create a database - if you do not have one already - with the PostgreSQL ``createdb`` command:
 
 ```bash
 $ createdb -E utf-8 --owner {your-database-user} spendb
