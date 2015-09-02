@@ -59,6 +59,8 @@ This should be pretty painless. Just run:
 $ pip install -r requirements.txt -e .
 ```
 
+One little pitfall: make sure you have the ``libmagic`` file type identification library  installed in your system (if not install it - on a mac e.g. with ``brew``). This one is needed for the [messytables](https://github.com/okfn/messytables) dependency.
+
 Next, download the JavaScript front-end application and install it via ``bower``:
 
 ```bash
