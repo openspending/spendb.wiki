@@ -153,6 +153,29 @@ $ curl -q http://localhost:5000/__ping__ >/dev/null
 
 This should result in "Pong." being printed to the background daemon's console.
 
+## Connect the ``spendb`` installation with your local ``spendb.ui`` repository
+
+Central file for serving the UI when running the ``spendb`` server is the ``spendb/templates/layout.html`` HTML template, bound to the ``/`` main entrypoint URL of the application in ``spendb/views/home.py``. The template includes the [spendb.ui](https://github.com/spendb/spendb.ui) javascript and CSS files.
+
+Paths for these inclusions are set with the following two settings in ``spendb/default_settings.py``:
+
+```ini
+ASSETS_PATH_PROD = 'https://dfmbkaoi4kurm.cloudfront.net/libs/spendb.ui/latest/build'
+ASSETS_PATH_DEBUG = '/static/spendb.ui/build'
+```
+
+If you want to connect to your local ``spendb.ui`` repository, start a server in the ``build`` directory of the ``spendb.ui`` repository:
+
+```bash
+$ python -m SimpleHTTPServer 5005
+```
+
+Then add the server path in your local ``settings.py`` file:
+
+```ini
+ASSETS_PATH_PROD = 'http://127.0.0.1:5005'
+```
+
 ## Test the install
 
 Run the tests like this:
