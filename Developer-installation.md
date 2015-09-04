@@ -116,6 +116,16 @@ Set the secret key to something uniquely unique:
 SECRET_KEY = 'SOME-VERY-LONG-STRING-WITH-ALL-SORTS-OF-DIFFERENT-CHARACTERS'
 ```
 
+For the file upload to work you have to add your Amazon S3 bucket credentials (it is generally advisable to create both a new bucket and a new user for this, and not using the one your multi-billion-dollar company relies on):
+
+```ini
+AWS_KEY_ID = 'YOUR-AMAZON-S3-KEY-ID'
+AWS_SECRET = 'YOUR-AMAZON-S3-SECRET'
+AWS_DATA_BUCKET = 'NAME-OF-YOUR-BUCKET'
+```
+
+Generally: it doesn't hurt, if you fill in useful values for the other configuration options as well!
+
 ## Running the application
 Start the ``Flask`` development server with:
 
