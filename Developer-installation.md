@@ -86,7 +86,15 @@ To continue the installation, create a database - if you do not have one already
 $ createdb -E utf-8 --owner {your-database-user} spendb
 ```
 
-Having done that, you can copy configuration templates:
+Initialise the database:
+
+```bash
+$ spendb db migrate
+```
+
+## Configuration
+
+Having done all the stuff above, you can copy configuration templates:
 
 ```bash
 $ cp prod_settings.py settings.py
@@ -108,19 +116,8 @@ Set the secret key to something uniquely unique:
 SECRET_KEY = 'SOME-VERY-LONG-STRING-WITH-ALL-SORTS-OF-DIFFERENT-CHARACTERS'
 ```
 
-Initialise the database:
-
-```bash
-$ spendb db migrate
-```
-
-Compile the translations:
-
-```bash
-$ python setup.py compile_catalog
-```
-
-Run the application:
+## Running the application
+Start the ``Flask`` development server with:
 
 ```bash
 $ spendb runserver
@@ -160,4 +157,12 @@ On the web user interface, register as a normal user. Once signed up, go into th
 
 ```sql
 UPDATE "account" SET admin = true WHERE "name" = 'username';
+```
+
+## Compiling translation files
+
+You can recompile the translation files with:
+
+```bash
+$ python setup.py compile_catalog
 ```
