@@ -5,7 +5,7 @@ SpenDB requires the following packages to be installed either locally or on appr
 * [Python](http://www.python.org/) >= 2.7, with [pip](http://pypi.python.org/pypi/pip) and [virtualenv](http://pypi.python.org/pypi/virtualenv)
 * [PostgreSQL](http://www.postgres.org/) >= 9.3. A database needs to be set up as UTF-8, and a user account must be able to alter the database schema at run-time.
 * [RabbitMQ](http://www.rabbitmq.com/) >= 2.6.1 or another processing queue supported by [celery](http://www.celeryproject.org/). For testing, non-queue processing is supported but not recommended.
-* [Node.js](http://nodejs.org), NPM and global installations of ``less``, ``uglifyjs`` and ``bower``. 
+* [Node.js](http://nodejs.org), NPM and global installations of ``less``, ``uglifyjs``, ``grunt-cli`` and ``bower``. 
 
 On a Debian/Ubuntu system, you can install all required dependencies with a command along the lines of:
 
